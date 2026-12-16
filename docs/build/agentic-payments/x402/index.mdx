@@ -123,6 +123,19 @@ Testnet and Mainnet (Mainnet requires an API key). Not independently audited; se
 
 </Note>
 
+#### Rumble Fish x402 Facilitator
+
+[Rumble Fish x402 Facilitator](https://github.com/rumblefishdev/stellar-x402) serves the standard `/verify`, `/settle`, and `/supported` endpoints for the `exact` scheme and implements the Bazaar discovery extension: a resource carrying discovery metadata is cataloged after a settled payment, once the facilitator has checked the seller's own unpaid 402, and the catalog is listed at `/discovery/resources`. It sponsors the settlement transaction fee, though classic accounts still fund their own base and trustline reserves. Its [seller guide](https://github.com/rumblefishdev/stellar-x402/blob/develop/docs/developer-guide/seller.md) takes a route from a new testnet account to a listing.
+
+- **Source**: https://github.com/rumblefishdev/stellar-x402
+- **Docs**: https://sorobanscan.com/api/docs/x402
+
+<Note>
+
+Testnet only, and not independently audited. See the project's [security notes](https://github.com/rumblefishdev/stellar-x402/tree/develop/docs/security) for more information.
+
+</Note>
+
 ## Examples
 
 - **x402 on Stellar (Stellar repo)** — Tools, examples, and references for the x402 protocol on Stellar. Use this as the canonical source for Stellar-specific x402 demos and tooling. [View on GitHub](https://github.com/stellar/x402-stellar)
